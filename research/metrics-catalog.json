@@ -1,0 +1,248 @@
+{
+  "title": "2026 GenAI Wrapped for FDEs — Verified Metrics Catalog",
+  "audience": "GenAI Forward Deployed Engineers (FDEs)",
+  "compiled_at": "2026-12-10",
+  "buckets": {
+    "1_model_velocity_economics_traffic": {
+      "sota_half_life": [
+        {
+          "metric": "Frontier release interval (OpenAI + Anthropic)",
+          "value": "25 days (13 releases Jan–mid-Nov 2026)",
+          "baseline": "52 days in 2025 (11 releases in 2024+2025 combined)",
+          "source": "Visual Capitalist / Artificial Analysis",
+          "url": "https://www.visualcapitalist.com/frontier-ai-model-race-anthropic-openai/"
+        },
+        {
+          "metric": "New models live per day on OpenRouter",
+          "value": "1.8 models/day",
+          "source": "OpenRouter State of AI 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026"
+        },
+        {
+          "metric": "Median #1 reign across 4 frontier indices (2026)",
+          "value": "22–42 days (LMArena 29d, AA Index 25d, Epoch 42d, Self-Reported 22d)",
+          "baseline": "2025 medians: LMArena 40d, AA Index 150d, Epoch 55d, Self-Reported 56d",
+          "source": "Benchmark Almanac",
+          "url": "https://www.benchmarkalmanac.com/insights/frontier/"
+        },
+        {
+          "metric": "Daily-ladder #1 displacement rate & mean tenure",
+          "value": "9.1 displacements/yr (40 days mean tenure) in 2026",
+          "baseline": "2024: 3.9/yr (93d); 2025: 5.6/yr (65d); typical advance = ~6 weeks of trend progress",
+          "caveat": "On chaining-free component scores, rival advances were 6.0/yr (2025) vs 5.7/yr (2026); no demand premium for #1",
+          "source": "Zhang & Xu (arXiv:2612.00902)",
+          "url": "https://arxiv.org/html/2612.00902"
+        },
+        {
+          "metric": "Token share going to models <3 months old (Oct 2026)",
+          "value": "82% (<1 month old: 43%; >6 months old: 6%)",
+          "baseline": "Nov 2025: 52% (<3 mo), 19% (>6 mo)",
+          "source": "OpenRouter State of AI 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026"
+        },
+        {
+          "metric": "Frontier Elo clustering",
+          "value": "4 labs within 25 Elo points on Arena (Mar 2026)",
+          "source": "Stanford HAI 2026 AI Index",
+          "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance"
+        }
+      ],
+      "unit_economics_and_agent_traffic": [
+        {
+          "metric": "Fixed-capability price drop rate",
+          "value": "~47% per quarter (13x/yr) since 2023; 66%/qtr (75x/yr) right after SOTA debut",
+          "source": "Epoch AI (Sep 2026)",
+          "url": "https://epoch.ai/publications/the-plunging-price-of-thought"
+        },
+        {
+          "metric": "Blended price per 1M paid tokens (OpenRouter, Jan–Nov 2026)",
+          "value": "-84% ($0.88/M Jan 5 -> $0.14/M Nov 23)",
+          "decomposition": "Prompt caching -33 pp (28%->85% cached), Open-weight shift -28 pp, Input-heavy mix -16 pp, Newer/cheaper models -3 pp",
+          "source": "OpenRouter State of AI 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026"
+        },
+        {
+          "metric": "Agentic overtake & traffic share",
+          "value": "Overtake date: Feb 6, 2026; 79% of tokens & 54% of spend in Nov 2026 on 21% of generations",
+          "baseline": "19% of tokens in Dec 2025",
+          "source": "OpenRouter State of AI 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026"
+        },
+        {
+          "metric": "Agentic vs. human request shape (Oct 2026)",
+          "value": "86,200 tokens/req (24x human ~3,500), 112 turns (vs 6), 80% tool-use (vs 1%), 94:1 input:output (vs 8:1), 91% cached input",
+          "source": "OpenRouter State of AI 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026"
+        },
+        {
+          "metric": "Reasoning share of agentic output tokens",
+          "value": "59% of output tokens (output/req doubled Dec->Oct)",
+          "source": "OpenRouter State of AI 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026"
+        },
+        {
+          "metric": "Cost per finished benchmark task spread",
+          "value": ">100x ($0.06 cheapest to $7.63 most expensive Claude); 20h coding task: GPT-6 Astra 65.5% @ $1,030 vs Opus 5.5 62.3% @ $99",
+          "source": "Artificial Analysis via kachar.dev",
+          "url": "https://kachar.dev/blog/state-of-ai-2026-for-people-who-ship"
+        },
+        {
+          "metric": "Multi-model routing intensity",
+          "value": "90th pct startups: 19 models across 8 labs/mo (enterprises: 18); median: 4.6 models; ~60% hub-and-spoke",
+          "source": "OpenRouter State of AI 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026"
+        }
+      ],
+      "open_weight_vs_closed": [
+        {
+          "metric": "Open-weight lag behind closed SOTA",
+          "value": "3–10 months across 4 indices (3 mo AA Index, 8 mo Epoch, 10 mo Arena Text; 127 days median on Arena)",
+          "source": "Benchmark Almanac / Jesse Hawkins",
+          "url": "https://www.benchmarkalmanac.com/insights/frontier/"
+        },
+        {
+          "metric": "OpenRouter open-weight share (Nov 2026)",
+          "value": "78% of tokens (up from 31% Dec '25), ~25% of spend",
+          "detail": "DeepSeek = 65% of open-weight tokens; Llama <0.1%; V4.1 Flash 1017 + V4.1 Flash >1/3 of all tokens",
+          "source": "OpenRouter State of AI 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026"
+        },
+        {
+          "metric": "Vercel AI Gateway open-weight share (Nov 2026)",
+          "value": "62% of tokens (up from 7% Dec '25), 30.7% of spend; US hosts take 96c per $1 spent on Chinese open-weight",
+          "source": "Vercel State of Production AI 2026",
+          "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026"
+        },
+        {
+          "metric": "Enterprise LLM API share (Menlo Ventures, $177B deployment spend)",
+          "value": "Anthropic 55% + OpenAI 31% = 86% of enterprise API spend; Open-source = 19% of tokens, 4% of spend",
+          "source": "Menlo Ventures 2026",
+          "url": "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/"
+        }
+      ]
+    },
+    "2_harness_engineering_tooling_evals": {
+      "harness_and_protocols": [
+        {
+          "metric": "Framework & vector usage in 11 production coding harnesses (~4M LoC)",
+          "value": "0/11 import agentic frameworks; 0/11 use vector embeddings for code; 9/11 use SKILL.md; 8/11 use MCP; 6/11 use ACP",
+          "source": "Darrigol (arXiv:2609.00006)",
+          "url": "https://arxiv.org/html/2609.00006"
+        },
+        {
+          "metric": "Repo-level context file adoption (2,926 GitHub repos)",
+          "value": "CLAUDE.md 45.4%, AGENTS.md 40.6%, copilot-instructions.md 35.1%; Skills/Subagents <20%",
+          "source": "Galster et al. (ACM 2026)",
+          "url": "https://doi.org/10.1145/3805760.3814887"
+        },
+        {
+          "metric": "MCP ecosystem scale (Nov 2026)",
+          "value": "10,000+ public servers; 5B+ total SDK downloads (4.5B+ in past year); 67% of tools & 90% of downloads in software dev; action tools 27%->65%",
+          "source": "MCP Blog / Anthropic / Stein et al.",
+          "url": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/"
+        },
+        {
+          "metric": "Code execution / bash over raw tool schemas",
+          "value": "Anthropic MCP-as-code: 150k->2k tokens (-98.7%); Vercel d0 (-80% tools -> bash): 80%->100% success, 3.5x faster (274.8s->77.4s), -37% tokens",
+          "caveat": "CE-MCP expands attack surface (16 MAESTRO attack classes); requires clean docs/semantic layer",
+          "source": "Anthropic / Vercel / arXiv:2602.15945",
+          "url": "https://vercel.com/blog/we-removed-80-percent-of-our-agents-tools"
+        }
+      ],
+      "retrieval_reality": [
+        {
+          "metric": "LongMemEval-S (116 questions): grep vs vector",
+          "value": "Inline grep beat inline vector in 10/10 harness-model pairs (Codex+GPT-5.4: 93.1% vs 75.9%); harness shifted Opus 4.6 from 76.7% to 93.1%",
+          "source": "Sen (arXiv:2605.15184)",
+          "url": "https://arxiv.org/html/2605.15184v1"
+        },
+        {
+          "metric": "FinanceBench (150 Qs, 54k pages): Classic RAG vs Agentic Grep vs Agentic Hybrid RAG",
+          "value": "Classic RAG 78.0% ($2.08, 9.7s) < Agentic Grep 84.7% ($3.84, 12.5s) < Agentic Hybrid RAG 88.7% ($2.95, 8.7s)",
+          "source": "Zenodo 24043607",
+          "url": "https://zenodo.org/records/24043607/files/paper.pdf"
+        },
+        {
+          "metric": "SWE-QA repo QA: pre-indexed semantic search vs subagent grep",
+          "value": "Semantic search 65.2% vs subagent grep 46.2% (<half cost); 41.8% of subagent failures occurred silently at planner-subagent handoff",
+          "source": "arXiv:2608.01507 (Aug 2026)",
+          "url": "https://arxiv.org/html/2608.01507"
+        }
+      ],
+      "multi_agent_and_evals": [
+        {
+          "metric": "Production agent topology",
+          "value": "Datadog: 59% of agentic requests make 1 service call, 18% >=3; Alibaba (n=1,906): 40% single-agent, 42% multi-agent, 15% HITL-first; 60% cite multi-agent state degradation #1 pain",
+          "source": "Datadog / Alibaba Cloud 2026",
+          "url": "https://www.datadoghq.com/state-of-ai-engineering/"
+        },
+        {
+          "metric": "Controlled multi-agent vs single-agent benchmarks",
+          "value": "Nature MI (260 configs): mean MAS gain 0.0% (-70% PlanCraft to +80.8% Finance; SWE-bench Verified degraded -1.3% to -12.8% across all MAS); Transactional study: Single 94.44% vs LLM-MAS 74.44%",
+          "source": "Kim et al. (Nature MI 2026) / Zenodo 22957164",
+          "url": "https://www.nature.com/articles/s42256-026-01268-y.pdf"
+        },
+        {
+          "metric": "Observability vs automated evals adoption",
+          "value": "LangChain (n=1,340): 89% observability (94% prod), 52.4% offline evals, 37.3% online evals; Alibaba: 55% manual spot checks, 6% trajectory evals; Inf. Softw. Tech. SLR: only 9% CI/CD evals",
+          "source": "LangChain / Alibaba / Corbacho et al.",
+          "url": "https://www.langchain.com/resources/state-of-agent-engineering"
+        }
+      ]
+    },
+    "3_coding_bottleneck_and_prod_blockers": {
+      "agentic_coding_second_order_effects": [
+        {
+          "metric": "Agentic PR share & adoption",
+          "value": ">40% of GitHub PRs in Sep 2026 started with agent draft (110M, 6x Mar); 65.9% Stack Overflow work use (Claude Code 65.5%, Copilot 58.7%, Codex 29.5%, Cursor 25.5%)",
+          "source": "GitHub Octoverse 2026 / Stack Overflow 2026",
+          "url": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/"
+        },
+        {
+          "metric": "Code complexity & review whiplash (Faros AI, 22k devs / 4k teams)",
+          "value": "+51.3% PR size, +59.7% files/PR, +156.6% median wait to 1st review, +441.5% median time in PR review, +31.3% PRs merged without review",
+          "source": "Faros AI 2026",
+          "url": "https://pages.faros.ai/hubfs/AI%5FEngineering%5FReport%5F2026%5FThe%5FAcceleration%5FWhiplash%5FFaros.pdf"
+        },
+        {
+          "metric": "Atlassian / DX AI SDLC Index (340k+ devs / 500+ orgs)",
+          "value": "AI-authored merged code 49%->70% (Apr->Oct); PR reviews/dev 13->22/mo; review wait 31m->98m (>=80% AI); 86h/yr lost waiting on review + 86h/yr on CI; survival 80%->68%",
+          "source": "Diginomica / Atlassian DX (Dec 2026)",
+          "url": "https://diginomica.com/time-ai-saved-developers-didnt-disappear-moved-review-1of2"
+        },
+        {
+          "metric": "Trust vs. verification gap",
+          "value": "96% don't fully trust AI code correctness, 38% say reviewing AI takes more effort, only 48% always check before committing",
+          "source": "Sonar State of Code 2026",
+          "url": "https://www.sonarsource.com/state-of-code-developer-survey-report.pdf"
+        },
+        {
+          "metric": "METR 50% vs 80% reliability horizon gap",
+          "value": "Opus 4.6: 12h (50%) vs 1h 10m (80%); Gemini 3.1 Pro: 6.4h vs 1.5h; GPT-5.4: 5.7h vs 54m; Mythos Preview: 17h 25m vs 3h 6m",
+          "source": "METR Time Horizon 1.1",
+          "url": "https://metr.org/time-horizons/"
+        }
+      ],
+      "production_blockers_and_graduation": [
+        {
+          "metric": "POC-to-production graduation (strict bar)",
+          "value": "82% of 2024 initiatives not in prod by Q1 2026; 47% of pilots killed; median 12 mo to prod (5 mo fast cluster vs 3.4x slower without exec sponsor)",
+          "source": "Prosigns State of Enterprise AI 2026",
+          "url": "https://prosigns.io/docs/prosigns-state-of-enterprise-ai-2026.pdf"
+        },
+        {
+          "metric": "Top ranked production blockers",
+          "value": "Integration & data readiness (EY 78%, Wing 50%/49%, Prosigns 38%); Security/governance (McKinsey ~66%, Prosigns 31%, LangChain 24.9%); Quality/consistency (LangChain 32%); Rate limits (Datadog: 60% of Feb LLM errors)",
+          "source": "EY / Wing VC / Prosigns / McKinsey / LangChain / Datadog",
+          "url": "https://www.datadoghq.com/state-of-ai-engineering/"
+        },
+        {
+          "metric": "Enterprise budget overshoot",
+          "value": "Planned 1.9x YoY AI spend growth -> actual 4.7x (~2.5x plan); 20% of orgs globally constrain AI use due to operating costs",
+          "source": "Menlo Ventures 2026 / McKinsey Global Survey 2026",
+          "url": "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/"
+        }
+      ]
+    }
+  }
+}
